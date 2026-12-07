@@ -35,6 +35,7 @@ export default function Footer() {
             Stanisław Jarocki
           </Link>
         </p>
+        <p>Hosted with love on Cloudflare Pages</p>
       </div>
     </footer>
   );
