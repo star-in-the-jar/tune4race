@@ -58,6 +58,7 @@ const About = () => {
             <h3>Warsztat tel.</h3>
             <a href="tel:+48577500184" className="hover:opacity-50 underline transition">577 500 184</a>
           </div>
+          <p>Zachęcamy do kontaktu telefonicznego.</p>
           <div>
             <h3>Email</h3>
             <a href="mailto:serwis@tune4race.pl" className="hover:opacity-50 underline transition">serwis@tune4race.pl</a>
