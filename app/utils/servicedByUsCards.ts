@@ -29,5 +29,32 @@ export const servicedByUsCards = [
     {
         src: "serviced_golf.jpg",
     },
+    {
+        src: "serviced-new/1000099042.jpg",
+    },
+    {
+        src: "serviced-new/1000101520.jpg",
+    },
+    {
+        src: "serviced-new/1000102757.jpg",
+    },
+    {
+        src: "serviced-new/1000104642.jpg",
+    },
+    {
+        src: "serviced-new/1000104717.jpg",
+    },
+    {
+        src: "serviced-new/1000105792.jpg",
+    },
+    {
+        src: "serviced-new/1000108550.jpg",
+    },
+    {
+        src: "serviced-new/1000109301.jpg",
+    },
+    {
+        src: "serviced-new/b42e8453-fa9e-44fd-ace6-b695676dfb40-1_all_32320.jpg",
+    },
 ];
 
